@@ -16,6 +16,9 @@
 
 [Get started](#five-minute-demo) · [Documentation](#documentation) · [Latest release](https://github.com/aaronphifer/triagewall/releases/latest)
 
+If TriageWall cuts your alert noise, a GitHub star helps other self-hosters and
+homelab defenders find it.
+
 ![TriageWall v0.4 overview](docs/assets/triagewall-v04-overview.png)
 
 <p align="center">
@@ -211,7 +214,9 @@ and known limitations.
 Bug reports and feature requests use the repository's structured
 [issue forms](https://github.com/aaronphifer/triagewall/issues/new/choose).
 Use [GitHub Discussions](https://github.com/aaronphifer/triagewall/discussions)
-for questions and implementation ideas. Read [SUPPORT.md](SUPPORT.md) for the
+for questions and implementation ideas. New contributors can start with issues labeled
+[good first issue](https://github.com/aaronphifer/triagewall/labels/good%20first%20issue)
+or [help wanted](https://github.com/aaronphifer/triagewall/labels/help%20wanted). Read [SUPPORT.md](SUPPORT.md) for the
 support boundary and [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull
 request.
 
